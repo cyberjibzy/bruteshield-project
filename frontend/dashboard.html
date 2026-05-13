@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard — BruteShield</title>
+  <link rel="stylesheet" href="/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="navbar">
+    <h1>🛡️ BruteShield</h1>
+    <nav class="flex">
+      <span id="userEmail" style="color:#c5cdf0; font-size:13px"></span>
+      <button class="btn ghost" id="logoutBtn">Logout</button>
+    </nav>
+  </div>
+
+  <div class="container">
+
+    <div class="grid grid-4">
+      <div class="card stat"><div class="num" id="statTotal">0</div><div class="label">Total attempts</div></div>
+      <div class="card stat"><div class="num" id="statSuccess" style="color:#6ee7a3">0</div><div class="label">Successful</div></div>
+      <div class="card stat"><div class="num" id="statFailed" style="color:#ff8a82">0</div><div class="label">Failed</div></div>
+      <div class="card stat"><div class="num" id="statBlocked" style="color:#ffcf5c">0</div><div class="label">Blocked IPs</div></div>
+    </div>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Last 24h activity</h3>
+        <canvas id="timelineChart" height="140"></canvas>
+      </div>
+      <div class="card">
+        <h3>Distribution</h3>
+        <canvas id="mixChart" height="140"></canvas>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Your domains</h3>
+      <form id="addDomainForm" class="flex" style="margin-bottom:16px">
+        <input id="domainName" placeholder="example.com" style="margin:0" />
+        <button class="btn" type="submit">Add domain</button>
+      </form>
+      <div id="domainList"></div>
+    </div>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Recent login attempts</h3>
+        <div id="logTable"></div>
+      </div>
+      <div class="card">
+        <h3>Currently blocked IPs</h3>
+        <div id="blockedTable"></div>
+      </div>
+    </div>
+
+    <div class="card" id="adminPanel" style="display:none">
+      <h2>👑 Admin Panel</h2>
+      <h3 style="margin-top:16px">All users</h3>
+      <div id="adminUsers"></div>
+      <h3 style="margin-top:24px">All domains</h3>
+      <div id="adminDomains"></div>
+    </div>
+
+  </div>
+
+  <script src="/script.js"></script>
+  <script>initDashboard();</script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login — BruteShield</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="navbar"><h1>🛡️ BruteShield</h1><nav><a href="/">Home</a><a href="/register.html">Register</a></nav></div>
+  <div class="container">
+    <div class="card center-form">
+      <h2>Sign in</h2>
+      <form id="loginForm">
+        <label>Email</label>
+        <input name="email" type="email" required />
+        <label>Password</label>
+        <input name="password" type="password" required />
+        <button class="btn" type="submit" style="width:100%">Sign in</button>
+        <p class="error" id="err"></p>
+      </form>
+      <p style="margin-top:14px; color:#8b95c4; font-size:13px">
+        No account? <a href="/register.html">Register</a>
+      </p>
+    </div>
+  </div>
+  <script src="/script.js"></script>
+  <script>initLogin();</script>
+</body>
+</html>

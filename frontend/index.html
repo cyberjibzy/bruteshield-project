@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BruteShield — Brute Force Detection SaaS</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="navbar">
+    <h1>🛡️ BruteShield</h1>
+    <nav>
+      <a href="/login.html">Login</a>
+      <a href="/register.html">Register</a>
+    </nav>
+  </div>
+  <div class="container">
+    <div class="card" style="text-align:center; padding: 60px 20px;">
+      <h2 style="font-size: 36px;">Real-time brute-force protection for any website</h2>
+      <p style="color:#8b95c4; margin: 16px 0 24px;">
+        Multi-tenant SaaS that ingests login events from your live websites,
+        detects credential-stuffing &amp; brute-force attacks in real time,
+        and tells you to <span style="color:#6ee7a3">ALLOW</span> or
+        <span style="color:#ff8a82">BLOCK</span>.
+      </p>
+      <a href="/register.html" class="btn">Get started — free</a>
+      <a href="/login.html" class="btn ghost" style="margin-left:8px">I have an account</a>
+    </div>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>How it works</h3>
+        <p style="color:#c5cdf0; line-height: 1.7;">
+          1. Register your domain and copy the API key.<br>
+          2. From your live site, on every login attempt POST the result to
+             <span class="code">/api/login_attempt</span>.<br>
+          3. We respond with <span class="code">ALLOW</span> or
+             <span class="code">BLOCK</span> in real time.<br>
+          4. Watch attacks live from your dashboard.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Example request</h3>
+<pre class="code" style="display:block; padding:14px; white-space:pre-wrap; line-height:1.6">curl -X POST http://localhost:5000/api/login_attempt \
+  -H "X-API-Key: YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"username":"alice","status":"failed","ip":"203.0.113.7"}'</pre>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Register — BruteShield</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="navbar"><h1>🛡️ BruteShield</h1><nav><a href="/">Home</a><a href="/login.html">Login</a></nav></div>
+  <div class="container">
+    <div class="card center-form">
+      <h2>Create account</h2>
+      <p style="color:#8b95c4; font-size:13px; margin-bottom:14px">
+        The first account becomes the admin.
+      </p>
+      <form id="regForm">
+        <label>Email</label>
+        <input name="email" type="email" required />
+        <label>Password (min 6 chars)</label>
+        <input name="password" type="password" minlength="6" required />
+        <button class="btn" type="submit" style="width:100%">Create account</button>
+        <p class="error" id="err"></p>
+      </form>
+    </div>
+  </div>
+  <script src="/script.js"></script>
+  <script>initRegister();</script>
+</body>
+</html>

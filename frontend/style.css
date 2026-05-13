@@ -1,0 +1,50 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #0b1020; color: #e6e9f2; min-height: 100vh;
+}
+a { color: #6ea8ff; text-decoration: none; }
+.container { max-width: 1200px; margin: 0 auto; padding: 24px; }
+.navbar {
+  background: #121833; padding: 14px 24px; display: flex; justify-content: space-between;
+  align-items: center; border-bottom: 1px solid #1f2750;
+}
+.navbar h1 { font-size: 18px; color: #fff; }
+.navbar nav a { margin-left: 16px; color: #c5cdf0; }
+.btn {
+  background: #4f7cff; color: #fff; border: 0; padding: 10px 16px; border-radius: 8px;
+  cursor: pointer; font-weight: 600;
+}
+.btn:hover { background: #3a66ec; }
+.btn.danger { background: #e3514a; }
+.btn.ghost { background: transparent; border: 1px solid #2a356b; color: #c5cdf0; }
+.card {
+  background: #121833; border: 1px solid #1f2750; border-radius: 12px;
+  padding: 20px; margin-bottom: 20px;
+}
+.grid { display: grid; gap: 16px; }
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 800px) { .grid-4, .grid-2 { grid-template-columns: 1fr; } }
+.stat { text-align: center; }
+.stat .num { font-size: 32px; font-weight: 700; color: #fff; }
+.stat .label { color: #8b95c4; margin-top: 6px; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; }
+input, select {
+  width: 100%; padding: 10px 12px; border: 1px solid #2a356b; background: #0b1020;
+  color: #e6e9f2; border-radius: 8px; margin-bottom: 12px; font-size: 14px;
+}
+label { display: block; font-size: 13px; color: #8b95c4; margin-bottom: 4px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid #1f2750; }
+th { color: #8b95c4; font-weight: 600; font-size: 12px; text-transform: uppercase; }
+.badge { padding: 3px 8px; border-radius: 6px; font-size: 12px; font-weight: 600; }
+.badge.success { background: #134e2c; color: #6ee7a3; }
+.badge.failed { background: #4a1c1c; color: #ff8a82; }
+.badge.block { background: #4a1c1c; color: #ff8a82; }
+.center-form { max-width: 400px; margin: 60px auto; }
+.code { background: #0b1020; padding: 6px 10px; border-radius: 6px; font-family: monospace; font-size: 12px; }
+.flex { display: flex; gap: 10px; align-items: center; }
+.error { color: #ff8a82; margin-top: 10px; font-size: 13px; }
+.success-msg { color: #6ee7a3; margin-top: 10px; font-size: 13px; }
+h2 { color: #fff; margin-bottom: 16px; }
+h3 { color: #fff; margin-bottom: 12px; font-size: 16px; }
